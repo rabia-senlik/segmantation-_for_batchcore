@@ -1,0 +1,15 @@
+# Veri seti (MVTec AD metal_nut boyutu büyük olduğu için repoya dahil edilmez)
+metal_nut_dataset/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Oluşturulan büyük model ve hafıza bankası çıktıları (scriptlerle yeniden üretilebilir)
+*.pt
+*.npy
+*.onnx
+
+# Geçici analiz görselleri
+patchcore_analiz_*.png
